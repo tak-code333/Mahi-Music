@@ -1,0 +1,302 @@
+[
+ {
+  "id": "s01",
+  "title": "Ae Mere Zohra Jabeen",
+  "artist": "Waqt",
+  "art": "mahi-1.png",
+  "v": [
+   0.5,
+   0.9,
+   0,
+   0.1,
+   0.6,
+   0.4
+  ],
+  "url": "https://github.com/tak-code333/Mahi-Music/releases/download/v1.0/Ae.Mere.Zohra.Jabeen.mp3"
+ },
+ {
+  "id": "s02",
+  "title": "Aye Meri Zohrajabeen (Phir Hera Pheri)",
+  "artist": "Phir Hera Pheri",
+  "art": "mahi-2.png",
+  "v": [
+   0.9,
+   0.4,
+   0,
+   0.6,
+   0.2,
+   0.1
+  ],
+  "url": "https://github.com/tak-code333/Mahi-Music/releases/download/v1.0/Aye.Meri.Zohrajabeen.Phir.Hera.Pheri.mp3"
+ },
+ {
+  "id": "s03",
+  "title": "Bairan (Duet Version)",
+  "artist": "Bairan",
+  "art": "mahi-3.png",
+  "v": [
+   0,
+   0.5,
+   0.8,
+   0,
+   0.3,
+   0.9
+  ],
+  "url": "https://github.com/tak-code333/Mahi-Music/releases/download/v1.0/Bairan.Duet.Version.KoshalWorld.Com.mp3"
+ },
+ {
+  "id": "s04",
+  "title": "Barsaat",
+  "artist": "Barsaat",
+  "art": "mahi-4.png",
+  "v": [
+   0.2,
+   0.7,
+   0.4,
+   0,
+   0.7,
+   0.5
+  ],
+  "url": "https://github.com/tak-code333/Mahi-Music/releases/download/v1.0/Barsaat.KoshalWorld.Com.mp3"
+ },
+ {
+  "id": "s05",
+  "title": "Bekhayali (Arijit Singh Version)",
+  "artist": "Arijit Singh",
+  "art": "mahi-5.png",
+  "v": [
+   0,
+   0.3,
+   0.9,
+   0.4,
+   0,
+   0.8
+  ],
+  "url": "https://github.com/tak-code333/Mahi-Music/releases/download/v1.0/Bekhayali.Arijit.Singh.Version.KoshalWorld.Com.mp3"
+ },
+ {
+  "id": "s06",
+  "title": "Boyfriend",
+  "artist": "Karan Aujla",
+  "art": "mahi-1.png",
+  "v": [
+   0.5,
+   0.5,
+   0,
+   0.8,
+   0,
+   0.2
+  ],
+  "url": "https://github.com/tak-code333/Mahi-Music/releases/download/v1.0/Boyfriend.-.Karan.Aujla.DJJOhAL.Com.mp3"
+ },
+ {
+  "id": "s07",
+  "title": "Chaleya",
+  "artist": "Chaleya",
+  "art": "mahi-2.png",
+  "v": [
+   0.6,
+   0.9,
+   0,
+   0.3,
+   0.4,
+   0.3
+  ],
+  "url": "https://github.com/tak-code333/Mahi-Music/releases/download/v1.0/Chaleya.KoshalWorld.Com.mp3"
+ },
+ {
+  "id": "s08",
+  "title": "Channa Mereya",
+  "artist": "Channa Mereya",
+  "art": "mahi-3.png",
+  "v": [
+   0,
+   0.4,
+   0.95,
+   0,
+   0.3,
+   0.9
+  ],
+  "url": "https://github.com/tak-code333/Mahi-Music/releases/download/v1.0/Channa.Mereya.KoshalWorld.Com.mp3"
+ },
+ {
+  "id": "s09",
+  "title": "Dillagi Ne Di Hawa",
+  "artist": "Dillagi Ne Di Hawa",
+  "art": "mahi-4.png",
+  "v": [
+   0.3,
+   0.7,
+   0.2,
+   0,
+   0.6,
+   0.4
+  ],
+  "url": "https://github.com/tak-code333/Mahi-Music/releases/download/v1.0/Dillagi.Ne.Di.Hawa.KoshalWorld.Com.mp3"
+ },
+ {
+  "id": "s10",
+  "title": "Dilruba Dilnasheen",
+  "artist": "Dilruba Dilnasheen",
+  "art": "mahi-5.png",
+  "v": [
+   0.2,
+   0.8,
+   0.3,
+   0,
+   0.7,
+   0.6
+  ],
+  "url": "https://github.com/tak-code333/Mahi-Music/releases/download/v1.0/Dilruba.Dilnasheen.KoshalWorld.Com.mp3"
+ },
+ {
+  "id": "s11",
+  "title": "For A Reason",
+  "artist": "Karan Aujla",
+  "art": "mahi-1.png",
+  "v": [
+   0.4,
+   0.5,
+   0.4,
+   0.6,
+   0.2,
+   0.4
+  ],
+  "url": "https://github.com/tak-code333/Mahi-Music/releases/download/v1.0/For.A.Reason.-.Karan.Aujla.DJJOhAL.Com.mp3"
+ },
+ {
+  "id": "s12",
+  "title": "Gehra Hua",
+  "artist": "Gehra Hua",
+  "art": "mahi-2.png",
+  "v": [
+   0.2,
+   0.7,
+   0.3,
+   0.4,
+   0.3,
+   0.5
+  ],
+  "url": "https://github.com/tak-code333/Mahi-Music/releases/download/v1.0/Gehra.Hua.KoshalWorld.Com.mp3"
+ },
+ {
+  "id": "s13",
+  "title": "Halka Halka",
+  "artist": "Rahat Fateh Ali Khan",
+  "art": "mahi-3.png",
+  "v": [
+   0.3,
+   0.8,
+   0.2,
+   0,
+   0.8,
+   0.5
+  ],
+  "url": "https://github.com/tak-code333/Mahi-Music/releases/download/v1.0/Halka.Halka.-.Rahat.Fateh.Ali.Khan.DJJOhAL.Com.mp3"
+ },
+ {
+  "id": "s14",
+  "title": "Kesariya",
+  "artist": "Kesariya",
+  "art": "mahi-4.png",
+  "v": [
+   0.5,
+   0.95,
+   0,
+   0.1,
+   0.5,
+   0.4
+  ],
+  "url": "https://github.com/tak-code333/Mahi-Music/releases/download/v1.0/Kesariya.KoshalWorld.Com.mp3"
+ },
+ {
+  "id": "s15",
+  "title": "Mere Rashke Qamar",
+  "artist": "Nusrat Fateh Ali Khan",
+  "art": "mahi-5.png",
+  "v": [
+   0.5,
+   0.9,
+   0.2,
+   0.3,
+   0.4,
+   0.4
+  ],
+  "url": "https://github.com/tak-code333/Mahi-Music/releases/download/v1.0/Mere.Rashke.Qamar.-.Nusrat.Fateh.Ali.Khan.mp3"
+ },
+ {
+  "id": "s16",
+  "title": "O Maahi",
+  "artist": "O Maahi",
+  "art": "mahi-1.png",
+  "v": [
+   0.2,
+   0.6,
+   0.6,
+   0,
+   0.5,
+   0.8
+  ],
+  "url": "https://github.com/tak-code333/Mahi-Music/releases/download/v1.0/O.Maahi.KoshalWorld.Com.mp3"
+ },
+ {
+  "id": "s17",
+  "title": "Sanson Ki Mala",
+  "artist": "Sanson Ki Mala",
+  "art": "mahi-2.png",
+  "v": [
+   0,
+   0.6,
+   0.5,
+   0,
+   0.9,
+   0.6
+  ],
+  "url": "https://github.com/tak-code333/Mahi-Music/releases/download/v1.0/Sanson.Ki.Mala.mp3"
+ },
+ {
+  "id": "s18",
+  "title": "Seet Lehar",
+  "artist": "Seet Lehar",
+  "art": "mahi-3.png",
+  "v": [
+   0.3,
+   0.5,
+   0.3,
+   0,
+   0.9,
+   0.3
+  ],
+  "url": "https://github.com/tak-code333/Mahi-Music/releases/download/v1.0/Seet.Lehar.KoshalWorld.Com.mp3"
+ },
+ {
+  "id": "s19",
+  "title": "Sheesha",
+  "artist": "Sheesha",
+  "art": "mahi-4.png",
+  "v": [
+   0.4,
+   0.5,
+   0.3,
+   0.5,
+   0.2,
+   0.3
+  ],
+  "url": "https://github.com/tak-code333/Mahi-Music/releases/download/v1.0/Sheesha.KoshalWorld.Com.mp3"
+ },
+ {
+  "id": "s20",
+  "title": "SOFTLY",
+  "artist": "SOFTLY",
+  "art": "mahi-5.png",
+  "v": [
+   0.3,
+   0.6,
+   0.2,
+   0.2,
+   0.8,
+   0.4
+  ],
+  "url": "https://github.com/tak-code333/Mahi-Music/releases/download/v1.0/SOFTLY.KoshalWorld.Com.mp3"
+ }
+]
