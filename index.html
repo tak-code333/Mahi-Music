@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAHI MUSIC</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <img id="heroPhoto" class="hero-photo" src="mahi-1.png" alt="Mahi">
+  <div class="hero-text">
+    <p class="brand">MAHI MUSIC ♡</p>
+    <h1 id="welcome">Hi Mahi, how are you feeling?</h1>
+    <p class="tag">Every mood deserves a melody.</p>
+  </div>
+</header>
+
+<main>
+  <section aria-label="Mood">
+    <div class="moods" id="moods"></div>
+    <p class="learn" id="learnInfo"></p>
+  </section>
+
+  <section>
+    <div class="bar">
+      <h2 id="listTitle">All songs</h2>
+      <input id="search" type="search" placeholder="Search songs" aria-label="Search songs">
+      <select id="sort" aria-label="Sort songs">
+        <option value="rec">Recommended</option>
+        <option value="az">A to Z</option>
+        <option value="liked">Liked first</option>
+      </select>
+    </div>
+    <ul id="list" class="list"></ul>
+  </section>
+</main>
+
+<footer class="player" id="player">
+  <img id="cover" src="mahi-1.png" alt="">
+  <div class="meta">
+    <strong id="title">Pick a song</strong>
+    <span id="sub">Choose a mood to begin</span>
+    <div class="seek"><span id="cur">0:00</span><input id="progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Song progress"><span id="dur">0:00</span></div>
+  </div>
+  <div class="ctrl">
+    <button id="shuffle" title="Shuffle" aria-pressed="false">⇄</button>
+    <button id="prev" title="Previous">⏮</button>
+    <button id="play" class="big" title="Play / pause">▶</button>
+    <button id="next" title="Next">⏭</button>
+    <button id="like" title="Like" aria-pressed="false">♡</button>
+    <input id="vol" type="range" min="0" max="1" step="0.01" value="0.8" aria-label="Volume">
+  </div>
+  <audio id="audio" preload="metadata"></audio>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
